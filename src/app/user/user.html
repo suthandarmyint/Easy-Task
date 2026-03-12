@@ -1,0 +1,12 @@
+<div>
+  <button [class.active]="selected" (click)="onSelectUser()">
+    <!-- property binding -->
+    <img 
+        [src]="imagePath"
+        [alt]="userObj.name" 
+    />
+    <!-- String Interpolation {{}} -->
+    <span>{{userObj.name}}</span> 
+  </button>
+</div>
+
